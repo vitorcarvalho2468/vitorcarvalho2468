@@ -1,16 +1,59 @@
-## Hi there 👋
+<h1 align="center">👋 Olá, eu sou o Vitor Carvalho</h1>
 
-<!--
-**vitorcarvalho2468/vitorcarvalho2468** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Desenvolvedor Backend Java Júnior</b><br>
+  📍 Guarulhos - SP, Brasil
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mim
+Sou estudante de **Ciência da Computação** e apaixonado por tecnologia.  
+Atualmente, estou me especializando em **desenvolvimento backend com Java**, criando projetos que envolvem **Spring Boot, MySQL, APIs REST** e boas práticas de código.  
+
+Busco minha primeira oportunidade como **Desenvolvedor Java Júnior**, com foco em aprender continuamente e contribuir em equipes de alto nível técnico.
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+<div align="center">
+
+| Linguagens | Banco de Dados | Frameworks | Outras Ferramentas |
+|-------------|----------------|-------------|---------------------|
+| ☕ Java | 🐬 MySQL | 🌱 Spring Boot | 🧩 Git / GitHub |
+| 🐍 Python | 💾 SQL | 🔧 JDBC | 🧠 Lógica de Programação |
+
+</div>
+
+---
+
+### 📂 Projetos em destaque
+
+💡 Em breve, você encontrará aqui meus principais projetos Java, incluindo:
+- **Sistema de Cadastro de Clientes (CRUD em Java)**
+- **Sistema de Login com MySQL**
+- **API REST com Spring Boot**
+
+Cada projeto terá um repositório dedicado, com código-fonte, explicação e instruções de execução.
+
+---
+
+### 📫 Contato
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vitor%20Carvalho-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vitor-carvalho2468/)  
+📧 **E-mail:** [vitorba2468@gmail.com](mailto:vitorba2468@gmail.com)
+
+</div>
+
+---
+
+### ⚡ Curiosidade
+> “Escrever código é transformar lógica em impacto real.”  
+
+Sou curioso, comunicativo e gosto de entender **como as coisas funcionam por trás da tela** — o que me levou a seguir o caminho do backend.
+
+---
+
